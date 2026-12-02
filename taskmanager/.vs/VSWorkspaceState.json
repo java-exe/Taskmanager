@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Core",
+    "\\Core\\include",
+    "\\Core\\include\\pm",
+    "\\Core\\include\\pm\\win"
+  ],
+  "SelectedNode": "\\Core\\include\\pm\\win\\ScopedHandle.h",
+  "PreviewInSolutionExplorer": false
+}

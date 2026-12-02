@@ -1,0 +1,8 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "Core\\out\\build\\x64-Debug",
+      "Core\\out\\install\\x64-Debug"
+    ]
+  }
+}
